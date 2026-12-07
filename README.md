@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/clever_marten_8321), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Timezone Trap](./practice/python/the-timezone-trap) | Python | Medium | 2026-12-07 |
 | [The Quarter Turn](./practice/python/the-quarter-turn) | Python | Easy | 2026-12-07 |
 
 <!-- datadriven:index:end -->
